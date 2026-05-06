@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nebula Dashboard — Case Study</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0a0a0b;
+      --bg-elevated: #111113;
+      --fg: #fafafa;
+      --muted: #71717a;
+      --accent: #f97350;
+      --accent-soft: rgba(249, 115, 80, 0.15);
+      --card: #18181b;
+      --border: #27272a;
+    }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background-color: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+    }
+    .font-display { font-family: 'Space Grotesk', sans-serif; }
+    .grid-pattern {
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background-image: 
+        linear-gradient(rgba(249, 115, 80, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(249, 115, 80, 0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+      z-index: -1;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    /* Hero Image Parallax Effect */
+    .hero-image-container {
+      transform: translateY(0);
+      transition: transform 0.1s linear;
+    }
+  </style>
+</head>
+<body>
+  <div class="grid-pattern"></div>
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 left-0 right-0 z-50 px-6 md:px-12 py-6 flex justify-between items-center" style="background: rgba(10, 10, 11, 0.8); backdrop-filter: blur(12px);">
+    <a href="index.html" class="font-display text-xl font-bold tracking-tight">
+      <span style="color: var(--accent)">A</span>lex.
+    </a>
+    <a href="index.html#work" class="btn-secondary text-sm py-2 px-4" style="border: 1px solid var(--border); border-radius: 50px;">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mr-2">
+        <line x1="19" y1="12" x2="5" y2="12"></line>
+        <polyline points="12 19 5 12 12 5"></polyline>
+      </svg>
+      Back to Projects
+    </a>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="pt-32 pb-16 px-6 md:px-12">
+    <div class="max-w-5xl mx-auto">
+      <div class="reveal mb-6">
+        <span class="project-tag" style="background: var(--accent-soft); color: var(--accent); padding: 0.5rem 1rem; border-radius: 50px; font-size: 0.8rem; font-weight: 600;">Web App & UI/UX</span>
+      </div>
+      <h1 class="reveal font-display text-5xl md:text-7xl font-bold mb-6 leading-tight">
+        Nebula Dashboard
+      </h1>
+      <p class="reveal text-xl md:text-2xl max-w-3xl" style="color: var(--muted);">
+        A comprehensive analytics dashboard designed to transform complex data into actionable insights for enterprise teams.
+      </p>
+    </div>
+  </header>
+
+  <!-- Hero Image -->
+  <section class="px-6 md:px-12 mb-20">
+    <div class="max-w-6xl mx-auto hero-image-container rounded-2xl overflow-hidden border" style="border-color: var(--border);">
+      <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=1600&h=900&fit=crop" alt="Nebula Dashboard Hero" class="w-full h-auto">
+    </div>
+  </section>
+
+  <!-- Project Details -->
+  <main class="px-6 md:px-12 pb-20">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-3 gap-16">
+      
+      <!-- Sidebar Info -->
+      <aside class="lg:col-span-1 space-y-8">
+        <div class="reveal p-6 rounded-xl" style="background: var(--card); border: 1px solid var(--border);">
+          <h3 class="font-display font-semibold text-sm mb-4" style="color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em;">Project Info</h3>
+          <div class="space-y-4">
+            <div>
+              <span class="block text-sm" style="color: var(--muted);">Client</span>
+              <span class="font-medium">Nebula Technologies</span>
+            </div>
+            <div>
+              <span class="block text-sm" style="color: var(--muted);">Role</span>
+              <span class="font-medium">Lead Designer & Developer</span>
+            </div>
+            <div>
+              <span class="block text-sm" style="color: var(--muted);">Duration</span>
+              <span class="font-medium">3 Months (2024)</span>
+            </div>
+            <div>
+              <span class="block text-sm" style="color: var(--muted);">Technologies</span>
+              <div class="flex flex-wrap gap-2 mt-2">
+                <span class="text-xs px-2 py-1 rounded" style="background: var(--bg); border: 1px solid var(--border);">React</span>
+                <span class="text-xs px-2 py-1 rounded" style="background: var(--bg); border: 1px solid var(--border);">D3.js</span>
+                <span class="text-xs px-2 py-1 rounded" style="background: var(--bg); border: 1px solid var(--border);">Node.js</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <a href="#" class="reveal btn-primary w-full justify-center">
+          Visit Live Site
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="7" y1="17" x2="17" y2="7"></line>
+            <polyline points="7 7 17 7 17 17"></polyline>
+          </svg>
+        </a>
+      </aside>
+
+      <!-- Main Content -->
+      <article class="lg:col-span-2 space-y-16">
+        
+        <!-- The Challenge -->
+        <section class="reveal">
+          <h2 class="font-display text-3xl font-bold mb-6">The Challenge</h2>
+          <p style="color: var(--muted);" class="mb-4">
+            Nebula Technologies approached us with a common but complex problem: their internal teams were drowning in data but starving for insights. Their legacy system was slow, cluttered, and required extensive training to navigate.
+          </p>
+          <p style="color: var(--muted);">
+            The goal was to redesign the entire analytics experience to make data accessible, actionable, and visually compelling for non-technical stakeholders.
+          </p>
+        </section>
+
+        <!-- The Solution -->
+        <section class="reveal">
+          <h2 class="font-display text-3xl font-bold mb-6">The Solution</h2>
+          <p style="color: var(--muted);" class="mb-6">
+            We built a custom dashboard from the ground up using React and D3.js, focusing on modularity and real-time performance. Key features included:
+          </p>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="p-4 rounded-lg" style="background: var(--card); border: 1px solid var(--border);">
+              <div class="w-10 h-10 rounded-lg flex items-center justify-center mb-3" style="background: var(--accent-soft);">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              </div>
+              <h4 class="font-semibold mb-1">Real-time Data</h4>
+              <p class="text-sm" style="color: var(--muted);">Live updates via WebSockets ensuring data is never stale.</p>
+            </div>
+            <div class="p-4 rounded-lg" style="background: var(--card); border: 1px solid var(--border);">
+              <div class="w-10 h-10 rounded-lg flex items-center justify-center mb-3" style="background: var(--accent-soft);">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+              </div>
+              <h4 class="font-semibold mb-1">Modular Widgets</h4>
+              <p class="text-sm" style="color: var(--muted);">Drag-and-drop interface for personalized layouts.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Visuals Gallery -->
+        <section class="reveal">
+          <h2 class="font-display text-3xl font-bold mb-6">Key Screens</h2>
+          <div class="space-y-6">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&h=800&fit=crop" alt="Dashboard View 1" class="rounded-xl w-full border" style="border-color: var(--border);">
+            <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=1200&h=800&fit=crop" alt="Dashboard View 2" class="rounded-xl w-full border" style="border-color: var(--border);">
+          </div>
+        </section>
+
+        <!-- Results -->
+        <section class="reveal p-8 rounded-2xl" style="background: linear-gradient(135deg, var(--card), var(--bg)); border: 1px solid var(--border);">
+          <h2 class="font-display text-3xl font-bold mb-8">The Results</h2>
+          <div class="grid sm:grid-cols-3 gap-8 text-center">
+            <div>
+              <div class="font-display text-4xl font-bold" style="color: var(--accent);">40%</div>
+              <div class="text-sm mt-1" style="color: var(--muted);">Faster Load Times</div>
+            </div>
+            <div>
+              <div class="font-display text-4xl font-bold" style="color: var(--accent);">85%</div>
+              <div class="text-sm mt-1" style="color: var(--muted);">User Adoption Rate</div>
+            </div>
+            <div>
+              <div class="font-display text-4xl font-bold" style="color: var(--accent);">2x</div>
+              <div class="text-sm mt-1" style="color: var(--muted);">Data Queries Speed</div>
+            </div>
+          </div>
+        </section>
+
+      </article>
+    </div>
+  </main>
+
+  <!-- Footer Nav -->
+  <footer class="py-12 px-6 md:px-12 border-t" style="border-color: var(--border);">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+      <span class="text-sm" style="color: var(--muted);">Next Project</span>
+      <a href="artisan.html" class="group flex items-center gap-4">
+        <span class="font-display text-2xl font-bold group-hover:text-[var(--accent)] transition-colors">Artisan Marketplace</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="transform group-hover:translate-x-2 transition-transform"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll Reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.1 });
+    reveals.forEach(el => revealObserver.observe(el));
+
+    // Simple Parallax on Hero Image (optional)
+    const heroImage = document.querySelector('.hero-image-container');
+    window.addEventListener('scroll', () => {
+       if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+       const y = window.scrollY;
+       if(y < 600) heroImage.style.transform = `translateY(${y * 0.1}px)`;
+    });
+  </script>
+</body>
+</html>
